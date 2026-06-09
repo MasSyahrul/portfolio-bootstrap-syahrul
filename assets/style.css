@@ -1,0 +1,81 @@
+.scroll-smooth {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+.navbar-fixed {
+  background-color: rgba(255, 255, 255, 0.7) !important;
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.blob-bg {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1;
+}
+.profile-img {
+  position: relative;
+  z-index: 2;
+}
+
+#to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  width: 50px;
+  height: 50px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.text-primary-custom {
+  color: #be185d !important;
+}
+.bg-primary-custom {
+  background-color: #be185d !important;
+}
+.btn-primary-custom {
+  background-color: #be185d !important;
+  border-color: #be185d !important;
+  color: white !important;
+}
+.btn-primary-custom:hover {
+  opacity: 0.9;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#portfolio .card, 
+#blog .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+#portfolio .card:hover, 
+#blog .card:hover {
+  transform: translateY(-10px); /* Card akan terangkat ke atas sejauh 10px */
+  box-shadow: 0 15px 30px rgba(190, 24, 93, 0.15) !important; /* Memberikan bayangan halus dengan nuansa warna pink custom-mu */
+}
+
+/* 2. Efek Zoom Halus pada Gambar di Dalam Card */
+#portfolio .card .card-img-top, 
+#blog .card .card-img-top {
+  transition: transform 0.5s ease;
+}
+
+#portfolio .card:hover .card-img-top, 
+#blog .card:hover .card-img-top {
+  transform: scale(1.05); /* Gambar akan membesar sedikit (zoom in) saat card di-hover */
+}
+
+/* Tambahan agar gambar yang membesar tidak keluar dari batas card */
+#portfolio .card, 
+#blog .card {
+  overflow: hidden; 
+}
+
